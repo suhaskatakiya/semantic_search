@@ -10,7 +10,6 @@ sentences = [
     "I enjoy programming in Python",
     "The weather is cold today"
 ]
-
 # Generate embeddings
 embeddings = model.encode(sentences)
 
@@ -25,3 +24,4 @@ similarity = cosine_similarity(embeddings)
 
 print("\nSimilarity Matrix:")
 print(similarity)
+print("hello world")
