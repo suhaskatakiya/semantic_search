@@ -1,3 +1,4 @@
+from sklearn.metrics.pairwise import cosine_similarity
 from sentence_transformers import SentenceTransformer
 
 # Load a pretrained embedding model
@@ -19,3 +20,8 @@ print(embeddings)
 
 print("\nShape:")
 print(embeddings.shape)
+
+similarity = cosine_similarity(embeddings)
+
+print("\nSimilarity Matrix:")
+print(similarity)
